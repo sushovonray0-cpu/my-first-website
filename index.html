@@ -1,42 +1,170 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Sushovon's Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sushovon's personal web developer portfolio.">
+  <title>Sushovon | Aspiring Web Developer</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <h1>Welcome to My Website</h1>
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">SUSHOVON<span>.</span></a>
 
-    <h2>About Me</h2>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
 
-    <p>Hello! My name is Sushovon.</p>
- <p>I am learning Web Development.</p>
-     <p>I read in class 9</p>
-    <p>I have two sisters</p>
-   <p>My father name is Subhas Ray</p>
-<p>My mother name is Sundari Ray.
-    She is a house wife.</p>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <h2>My Hobbies</h2>
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="tagline">WELCOME TO MY PORTFOLIO</p>
 
-    <ul>
-        <li>Coding</li>
-        <li>Cricket</li>
-        <li>Learning New Skills</li>
-    </ul>
+        <h1>Hi, I'm <span>Sushovon</span></h1>
 
-    <h2>My Favourite Website</h2>
+        <h2>Aspiring Web Developer</h2>
 
-    <a href="https://www.google.com">
-        Visit Google
-    </a>
+        <p class="hero-description">
+          I love coding, technology and building websites.
+          I'm learning new skills and creating projects
+          to improve my development journey.
+        </p>
 
-    <br><br>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
 
-    <button>Click Me</button>
+      <div class="hero-visual">
+        <div class="code-card">
+          <span class="code-dot"></span>
+          <span class="code-dot"></span>
+          <span class="code-dot"></span>
+          <pre><code>const developer = {
+  name: "Sushovon",
+  skills: [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  goal: "Keep Learning"
+};</code></pre>
+        </div>
+      </div>
+    </section>
 
+    <section id="about" class="section">
+      <p class="section-label">GET TO KNOW ME</p>
+      <h2 class="section-title">About <span>Me</span></h2>
+
+      <div class="about-box">
+        <h3>I'm Sushovon</h3>
+        <p>
+          I love coding, technology and building websites.
+          I am an aspiring web developer who enjoys learning
+          programming and creating useful digital experiences.
+        </p>
+        <p>
+          My current focus is HTML, CSS and JavaScript.
+          My goal is to become a skilled web developer.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <p class="section-label">WHAT I'M LEARNING</p>
+      <h2 class="section-title">My <span>Skills</span></h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">5</div>
+          <h3>HTML</h3>
+          <p>Building website structure and content.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">#</div>
+          <h3>CSS</h3>
+          <p>Creating beautiful and responsive designs.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>Learning interactive website functionality.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="section-label">MY RECENT WORK</p>
+      <h2 class="section-title">My <span>Projects</span></h2>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <span class="project-number">01</span>
+          <h3>My First Website</h3>
+          <p>A simple website built using HTML.</p>
+          <span class="project-tech">HTML</span>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number">02</span>
+          <h3>Login Page</h3>
+          <p>A modern frontend login page design.</p>
+          <span class="project-tech">HTML + CSS</span>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number">03</span>
+          <h3>Personal Portfolio</h3>
+          <p>My personal portfolio website.</p>
+          <span class="project-tech">HTML + CSS + JS</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <p class="section-label">GET IN TOUCH</p>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+
+      <div class="contact-box">
+        <h3>Let's Connect!</h3>
+        <p>
+          Thank you for visiting my portfolio.
+          I'm always interested in learning and building new things.
+        </p>
+        <a href="mailto:your-email@example.com" class="btn">
+          Send Me an Email
+        </a>
+        <p class="small-note">
+          Replace the example email with an address you choose to publish.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <h3>SUSHOVON<span>.</span></h3>
+    <p>Learning Today. Building Tomorrow.</p>
+    <p class="copyright">© 2026 Sushovon. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
-<img src="c:\Users\sunda\Downloads\TinyToon World_ Big Smiles.png" width="200">
